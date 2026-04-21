@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>GMIHMC01 - Horizontal Machining Center</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Poppins', sans-serif;
+      background: #0f172a;
+      color: #e2e8f0;
+    }
+
+    header {
+      text-align: center;
+      padding: 60px 20px 30px;
+      background: linear-gradient(135deg, #1e293b, #020617);
+      animation: fadeIn 1.5s ease-in-out;
+    }
+
+    header h1 {
+      font-size: 3rem;
+      margin: 0;
+      color: #38bdf8;
+    }
+
+    header p {
+      opacity: 0.8;
+      margin-top: 10px;
+    }
+
+    .hero {
+      text-align: center;
+      padding: 20px;
+    }
+
+    .hero img {
+      width: 90%;
+      max-width: 800px;
+      border-radius: 15px;
+      box-shadow: 0 10px 30px rgba(0,0,0,0.6);
+      transition: transform 0.4s;
+    }
+
+    .hero img:hover {
+      transform: scale(1.03);
+    }
+
+    .video {
+      margin-top: 30px;
+      display: flex;
+      justify-content: center;
+    }
+
+    .video iframe {
+      width: 90%;
+      max-width: 800px;
+      height: 450px;
+      border-radius: 15px;
+      border: none;
+      box-shadow: 0 10px 30px rgba(0,0,0,0.6);
+    }
+
+    .container {
+      width: 90%;
+      max-width: 1200px;
+      margin: auto;
+      padding: 40px 0;
+    }
+
+    .section {
+      background: #1e293b;
+      margin-bottom: 25px;
+      padding: 25px;
+      border-radius: 15px;
+      box-shadow: 0 10px 25px rgba(0,0,0,0.4);
+      transition: transform 0.3s, box-shadow 0.3s;
+    }
+
+    .section:hover {
+      transform: translateY(-8px);
+      box-shadow: 0 15px 35px rgba(0,0,0,0.6);
+    }
+
+    .section h2 {
+      color: #22c55e;
+      margin-bottom: 15px;
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 15px;
+    }
+
+    .card {
+      background: #020617;
+      padding: 15px;
+      border-radius: 10px;
+      transition: background 0.3s;
+    }
+
+    .card:hover {
+      background: #334155;
+    }
+
+    footer {
+      text-align: center;
+      padding: 20px;
+      font-size: 0.9rem;
+      opacity: 0.6;
+    }
+
+    @keyframes fadeIn {
+      from {opacity: 0; transform: translateY(-20px);} 
+      to {opacity: 1; transform: translateY(0);} 
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>GMIHMC01</h1>
+  <p>Advanced Horizontal Machining Center</p>
+</header>
+
+<div class="hero">
+  <!-- 3D Machine Image -->
+  <img src="https://images.unsplash.com/photo-1581092580497-e0d23cbdf1dc" alt="GMIHMC01 Machine 3D View">
+
+  <!-- Embedded Demo Video -->
+  <div class="video">
+    <iframe src="https://www.youtube.com/embed/dQw4w9WgXcQ" title="Machine Demo Video" allowfullscreen></iframe>
+  </div>
+</div>
+
+<div class="container">
+
+  <div class="section">
+    <h2>Axis Travel</h2>
+    <div class="grid">
+      <div class="card">X-Axis: 800 mm</div>
+      <div class="card">Y-Axis: 700 mm</div>
+      <div class="card">Z-Axis: 750 mm</div>
+    </div>
+  </div>
+
+  <div class="section">
+    <h2>General Specifications</h2>
+    <div class="grid">
+      <div class="card">Machine Type: Horizontal Machining Center</div>
+      <div class="card">Control System: CNC (Fanuc/Siemens)</div>
+      <div class="card">Rapid Traverse: 48 m/min</div>
+      <div class="card">Machine Weight: 9500 kg</div>
+    </div>
+  </div>
+
+  <div class="section">
+    <h2>Spindle Details</h2>
+    <div class="grid">
+      <div class="card">Spindle Speed: 12,000 RPM</div>
+      <div class="card">Spindle Taper: BT40</div>
+      <div class="card">Motor Power: 18.5 kW</div>
+      <div class="card">Cooling: Oil Cooling System</div>
+    </div>
+  </div>
+
+  <div class="section">
+    <h2>Tool System</h2>
+    <div class="grid">
+      <div class="card">Tool Capacity: 30 Tools</div>
+      <div class="card">Tool Change Time: 2.5 sec</div>
+      <div class="card">Tool Holder Type: BT40</div>
+    </div>
+  </div>
+
+  <div class="section">
+    <h2>Table Specifications</h2>
+    <div class="grid">
+      <div class="card">Table Size: 630 x 630 mm</div>
+      <div class="card">Max Load: 1200 kg</div>
+      <div class="card">Pallet System: Dual Pallet</div>
+    </div>
+  </div>
+
+  <div class="section">
+    <h2>Additional Features</h2>
+    <div class="grid">
+      <div class="card">Automatic Tool Changer</div>
+      <div class="card">Coolant Through Spindle</div>
+      <div class="card">Chip Conveyor System</div>
+      <div class="card">High Precision Linear Guides</div>
+    </div>
+  </div>
+
+</div>
+
+<footer>
+  © 2026 GMIHMC01 | Precision Engineering Excellence
+</footer>
+
+</body>
+</html>
